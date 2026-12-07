@@ -1,0 +1,34 @@
+# 原始数据库、题库、真实答案和答题证据
+raw_data/
+MatCha_upstream/
+MatCha_Data/
+private/
+results/evaluation_results.csv
+answer_key.csv
+wrong_answers.csv
+*.zip
+
+# Python 环境和缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+
+# 个人 Agent 配置和敏感信息
+.env
+.env.*
+*.key
+*.pem
+.mcp.json
+**/mcp.json
+.claude/
+.codex/
+.agents/
+.trae/
+.qoder/
+.kimi-code/
+.codebuddy/
+.vscode/
+.idea/
