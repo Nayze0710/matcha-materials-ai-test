@@ -1,0 +1,5 @@
+topic,model,n_total,n_correct,accuracy_percent
+Surface Microstructure Assessment,model_A,2,1,50.0
+Characterization Technique Identification,model_A,1,1,100.0
+Crystallinity Classification,model_A,1,0,0.0
+Defect Type Classification,model_A,1,1,100.0

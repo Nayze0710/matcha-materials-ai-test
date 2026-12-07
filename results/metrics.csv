@@ -1,0 +1,2 @@
+model,n_total,n_correct,n_wrong,n_refused,n_invalid,n_error,n_missing,n_valid,accuracy_percent,coverage_percent
+model_A,5,3,2,0,0,0,0,5,60.0,100.0

@@ -1,0 +1,30 @@
+category_type,category,count
+规模,记录数,1261
+规模,题目数,1500
+规模,topic 类别数,21
+规模,图像类别数,4
+图像类别,microscopy,779
+图像类别,graph,324
+图像类别,diffraction,90
+图像类别,parent,68
+任务类别,Surface Microstructure Assessment,393
+任务类别,Image Content Analysis,244
+任务类别,Characterization Technique Identification,132
+任务类别,Phase Analysis,90
+任务类别,Physical and Chemical Properties Inference,89
+任务类别,Crystallographic Data Inference,88
+任务类别,Crystallinity Classification,79
+任务类别,Defect Type Classification,72
+任务类别,Material Morphology and Composition Uniformity Assessment,65
+任务类别,Infrared (IR) and Raman (RS) Spectral Analysis,49
+任务类别,Grain/Pore Size Classification,42
+任务类别,Material Classification,33
+任务类别,Mechanical Properties Analysis,25
+任务类别,Characterization Purpose Inference,21
+任务类别,Element Distribution Homogeneity Assessment,18
+任务类别,XRD Pattern Analysis,14
+任务类别,Surface Roughness Assessment,11
+任务类别,XPS Spectrum Analysis,11
+任务类别,Multiphase Interface Assessment,8
+任务类别,Thermal Analysis,8
+任务类别,Elemental Mapping Analysis,8
